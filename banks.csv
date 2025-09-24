@@ -1,0 +1,455 @@
+,entity,year,fixed_telephone_subs,fixed_broadband_subs,mobile_cell_subs,continent
+3802,East Asia and Pacific (WB),1975-01-01,42451330.0,,0.0,Unknown
+3803,East Asia and Pacific (WB),1976-01-01,45449332.0,,0.0,Unknown
+3804,East Asia and Pacific (WB),1977-01-01,47921464.0,,0.0,Unknown
+3805,East Asia and Pacific (WB),1978-01-01,50608384.0,,0.0,Unknown
+3806,East Asia and Pacific (WB),1979-01-01,53500756.0,,0.0,Unknown
+3807,East Asia and Pacific (WB),1980-01-01,56470760.0,,0.0,Unknown
+3808,East Asia and Pacific (WB),1981-01-01,58665536.0,,13275.0,Unknown
+3809,East Asia and Pacific (WB),1982-01-01,62110196.0,,19804.0,Unknown
+3810,East Asia and Pacific (WB),1983-01-01,65888336.0,,27198.0,Unknown
+3811,East Asia and Pacific (WB),1984-01-01,69076340.0,,43142.0,Unknown
+3812,East Asia and Pacific (WB),1985-01-01,72800800.0,,68229.0,Unknown
+3813,East Asia and Pacific (WB),1986-01-01,76858310.0,,128390.0,Unknown
+3814,East Asia and Pacific (WB),1987-01-01,81242280.0,,226225.0,Unknown
+3815,East Asia and Pacific (WB),1988-01-01,86963040.0,,424070.0,Unknown
+3816,East Asia and Pacific (WB),1989-01-01,92969180.0,,909037.0,Unknown
+3817,East Asia and Pacific (WB),1990-01-01,99404900.0,,1646510.0,Unknown
+3818,East Asia and Pacific (WB),1991-01-01,105904160.0,,2745300.0,Unknown
+3819,East Asia and Pacific (WB),1992-01-01,113367440.0,,4057172.0,Unknown
+3820,East Asia and Pacific (WB),1993-01-01,123963130.0,,6029736.0,Unknown
+3821,East Asia and Pacific (WB),1994-01-01,140005660.0,,11252989.0,Unknown
+3822,East Asia and Pacific (WB),1995-01-01,159705780.0,,24600036.0,Unknown
+3823,East Asia and Pacific (WB),1996-01-01,180990420.0,,49285028.0,Unknown
+3824,East Asia and Pacific (WB),1997-01-01,202694260.0,,74880630.0,Unknown
+3825,East Asia and Pacific (WB),1998-01-01,219034900.0,,107364780.0,Unknown
+3826,East Asia and Pacific (WB),1999-01-01,248071660.0,,159909700.0,Unknown
+3827,East Asia and Pacific (WB),2000-01-01,287161400.0,5502154.0,234862420.0,Unknown
+3828,East Asia and Pacific (WB),2001-01-01,324443840.0,14174055.0,328614800.0,Unknown
+3829,East Asia and Pacific (WB),2002-01-01,360379330.0,26912268.0,425643650.0,Unknown
+3830,East Asia and Pacific (WB),2003-01-01,409243040.0,42925828.0,522343740.0,Unknown
+3831,East Asia and Pacific (WB),2004-01-01,464477440.0,64143610.0,630000400.0,Unknown
+3832,East Asia and Pacific (WB),2005-01-01,495148640.0,83423790.0,730403000.0,Unknown
+3833,East Asia and Pacific (WB),2006-01-01,519103780.0,105572184.0,852804700.0,Unknown
+3834,East Asia and Pacific (WB),2007-01-01,520507000.0,126899470.0,1045698750.0,Unknown
+3835,East Asia and Pacific (WB),2008-01-01,508617200.0,150486990.0,1252372700.0,Unknown
+3836,East Asia and Pacific (WB),2009-01-01,512863460.0,179028510.0,1435263600.0,Unknown
+3837,East Asia and Pacific (WB),2010-01-01,497065800.0,204757980.0,1642135600.0,Unknown
+3838,East Asia and Pacific (WB),2011-01-01,481743680.0,241184450.0,1868450200.0,Unknown
+3839,East Asia and Pacific (WB),2012-01-01,472891330.0,264487100.0,2071652500.0,Unknown
+3840,East Asia and Pacific (WB),2013-01-01,451418720.0,282207330.0,2238091300.0,Unknown
+3841,East Asia and Pacific (WB),2014-01-01,424084260.0,296268450.0,2371023600.0,Unknown
+3842,East Asia and Pacific (WB),2015-01-01,388833470.0,378241440.0,2403227100.0,Unknown
+3843,East Asia and Pacific (WB),2016-01-01,362757220.0,429768960.0,2561912800.0,Unknown
+3844,East Asia and Pacific (WB),2017-01-01,354626720.0,507935940.0,2722440000.0,Unknown
+3845,East Asia and Pacific (WB),2018-01-01,343141570.0,528688450.0,2848763400.0,Unknown
+3846,East Asia and Pacific (WB),2019-01-01,339239330.0,579763840.0,3042652400.0,Unknown
+3847,East Asia and Pacific (WB),2020-01-01,326796450.0,624197800.0,3008215300.0,Unknown
+3848,East Asia and Pacific (WB),2021-01-01,321555970.0,685535040.0,3033846500.0,Unknown
+3849,East Asia and Pacific (WB),1960-01-01,,,0.0,Unknown
+3850,East Asia and Pacific (WB),1965-01-01,,,0.0,Unknown
+3851,East Asia and Pacific (WB),1970-01-01,,,0.0,Unknown
+3883,Europe and Central Asia (WB),1960-01-01,24818952.0,,0.0,Unknown
+3884,Europe and Central Asia (WB),1961-01-01,24818966.0,,,Unknown
+3885,Europe and Central Asia (WB),1962-01-01,24818966.0,,,Unknown
+3886,Europe and Central Asia (WB),1963-01-01,24818966.0,,,Unknown
+3887,Europe and Central Asia (WB),1964-01-01,24818966.0,,,Unknown
+3888,Europe and Central Asia (WB),1965-01-01,35332244.0,,0.0,Unknown
+3889,Europe and Central Asia (WB),1966-01-01,35334210.0,,,Unknown
+3890,Europe and Central Asia (WB),1967-01-01,35334210.0,,,Unknown
+3891,Europe and Central Asia (WB),1968-01-01,35334210.0,,,Unknown
+3892,Europe and Central Asia (WB),1969-01-01,35334210.0,,,Unknown
+3893,Europe and Central Asia (WB),1970-01-01,51560564.0,,0.0,Unknown
+3894,Europe and Central Asia (WB),1971-01-01,51560560.0,,,Unknown
+3895,Europe and Central Asia (WB),1972-01-01,51560560.0,,,Unknown
+3896,Europe and Central Asia (WB),1973-01-01,51560560.0,,,Unknown
+3897,Europe and Central Asia (WB),1974-01-01,51560560.0,,,Unknown
+3898,Europe and Central Asia (WB),1975-01-01,83576320.0,,0.0,Unknown
+3899,Europe and Central Asia (WB),1976-01-01,90678200.0,,0.0,Unknown
+3900,Europe and Central Asia (WB),1977-01-01,99472880.0,,0.0,Unknown
+3901,Europe and Central Asia (WB),1978-01-01,108313930.0,,0.0,Unknown
+3902,Europe and Central Asia (WB),1979-01-01,119034580.0,,0.0,Unknown
+3903,Europe and Central Asia (WB),1980-01-01,127465830.0,,23482.0,Unknown
+3904,Europe and Central Asia (WB),1981-01-01,136220060.0,,50310.0,Unknown
+3905,Europe and Central Asia (WB),1982-01-01,143530530.0,,79375.0,Unknown
+3906,Europe and Central Asia (WB),1983-01-01,151308000.0,,118093.0,Unknown
+3907,Europe and Central Asia (WB),1984-01-01,159009870.0,,179574.0,Unknown
+3908,Europe and Central Asia (WB),1985-01-01,166730560.0,,322211.0,Unknown
+3909,Europe and Central Asia (WB),1986-01-01,174207150.0,,559165.0,Unknown
+3910,Europe and Central Asia (WB),1987-01-01,182882190.0,,952116.0,Unknown
+3911,Europe and Central Asia (WB),1988-01-01,192941440.0,,1580365.0,Unknown
+3912,Europe and Central Asia (WB),1989-01-01,203664050.0,,2495466.0,Unknown
+3913,Europe and Central Asia (WB),1990-01-01,216179180.0,,3455438.0,Unknown
+3914,Europe and Central Asia (WB),1991-01-01,226785860.0,,4724050.0,Unknown
+3915,Europe and Central Asia (WB),1992-01-01,236942240.0,,6253475.0,Unknown
+3916,Europe and Central Asia (WB),1993-01-01,246565760.0,,9292868.0,Unknown
+3917,Europe and Central Asia (WB),1994-01-01,255886400.0,,15157048.0,Unknown
+3918,Europe and Central Asia (WB),1995-01-01,267076050.0,,24086840.0,Unknown
+3919,Europe and Central Asia (WB),1996-01-01,278285820.0,,37967084.0,Unknown
+3920,Europe and Central Asia (WB),1997-01-01,290725380.0,,61012304.0,Unknown
+3921,Europe and Central Asia (WB),1998-01-01,300725860.0,,104327310.0,Unknown
+3922,Europe and Central Asia (WB),1999-01-01,310450880.0,,181451840.0,Unknown
+3923,Europe and Central Asia (WB),2000-01-01,319863550.0,,290863900.0,Unknown
+3924,Europe and Central Asia (WB),2001-01-01,323460300.0,,358720670.0,Unknown
+3925,Europe and Central Asia (WB),2002-01-01,327713600.0,13727835.0,407856130.0,Unknown
+3926,Europe and Central Asia (WB),2003-01-01,328182820.0,24979186.0,473112450.0,Unknown
+3927,Europe and Central Asia (WB),2004-01-01,334420260.0,43256736.0,576329800.0,Unknown
+3928,Europe and Central Asia (WB),2005-01-01,334057470.0,66095092.0,708256900.0,Unknown
+3929,Europe and Central Asia (WB),2006-01-01,338654530.0,91501480.0,829272300.0,Unknown
+3930,Europe and Central Asia (WB),2007-01-01,333437470.0,116707960.0,935575000.0,Unknown
+3931,Europe and Central Asia (WB),2008-01-01,330283070.0,136931470.0,1015995650.0,Unknown
+3932,Europe and Central Asia (WB),2009-01-01,337699040.0,153568080.0,1058756900.0,Unknown
+3933,Europe and Central Asia (WB),2010-01-01,333946460.0,168621890.0,1070069500.0,Unknown
+3934,Europe and Central Asia (WB),2011-01-01,328041950.0,181138320.0,1073086800.0,Unknown
+3935,Europe and Central Asia (WB),2012-01-01,318955620.0,192487470.0,1096316200.0,Unknown
+3936,Europe and Central Asia (WB),2013-01-01,314696700.0,204571400.0,1122746500.0,Unknown
+3937,Europe and Central Asia (WB),2014-01-01,307543870.0,212703000.0,1122665900.0,Unknown
+3938,Europe and Central Asia (WB),2015-01-01,297976030.0,224231360.0,1122946300.0,Unknown
+3939,Europe and Central Asia (WB),2016-01-01,290245860.0,233418320.0,1125754800.0,Unknown
+3940,Europe and Central Asia (WB),2017-01-01,284090340.0,246113390.0,1132023800.0,Unknown
+3941,Europe and Central Asia (WB),2018-01-01,273568300.0,254895760.0,1130270300.0,Unknown
+3942,Europe and Central Asia (WB),2019-01-01,264893870.0,262033760.0,1155577500.0,Unknown
+3943,Europe and Central Asia (WB),2020-01-01,258047230.0,274809150.0,1149936000.0,Unknown
+3944,Europe and Central Asia (WB),2021-01-01,188670690.0,249376690.0,1063623360.0,Unknown
+7899,Latin America and Caribbean (WB),1960-01-01,2770517.0,,0.0,Unknown
+7900,Latin America and Caribbean (WB),1961-01-01,2770517.0,,,Unknown
+7901,Latin America and Caribbean (WB),1962-01-01,2770517.0,,,Unknown
+7902,Latin America and Caribbean (WB),1963-01-01,2770517.0,,,Unknown
+7903,Latin America and Caribbean (WB),1964-01-01,2770517.0,,,Unknown
+7904,Latin America and Caribbean (WB),1965-01-01,3586443.0,,0.0,Unknown
+7905,Latin America and Caribbean (WB),1966-01-01,3742898.0,,,Unknown
+7906,Latin America and Caribbean (WB),1967-01-01,3742898.0,,,Unknown
+7907,Latin America and Caribbean (WB),1968-01-01,3742898.0,,,Unknown
+7908,Latin America and Caribbean (WB),1969-01-01,3742898.0,,,Unknown
+7909,Latin America and Caribbean (WB),1970-01-01,5168048.0,,0.0,Unknown
+7910,Latin America and Caribbean (WB),1971-01-01,5324503.0,,,Unknown
+7911,Latin America and Caribbean (WB),1972-01-01,5324503.0,,,Unknown
+7912,Latin America and Caribbean (WB),1973-01-01,5324503.0,,,Unknown
+7913,Latin America and Caribbean (WB),1974-01-01,5324503.0,,,Unknown
+7914,Latin America and Caribbean (WB),1975-01-01,8398501.0,,0.0,Unknown
+7915,Latin America and Caribbean (WB),1976-01-01,9348122.0,,0.0,Unknown
+7916,Latin America and Caribbean (WB),1977-01-01,10368375.0,,0.0,Unknown
+7917,Latin America and Caribbean (WB),1978-01-01,11651964.0,,0.0,Unknown
+7918,Latin America and Caribbean (WB),1979-01-01,12717051.0,,0.0,Unknown
+7919,Latin America and Caribbean (WB),1980-01-01,13918900.0,,0.0,Unknown
+7920,Latin America and Caribbean (WB),1981-01-01,15444346.0,,0.0,Unknown
+7921,Latin America and Caribbean (WB),1982-01-01,16713096.0,,0.0,Unknown
+7922,Latin America and Caribbean (WB),1983-01-01,17568832.0,,0.0,Unknown
+7923,Latin America and Caribbean (WB),1984-01-01,19004588.0,,0.0,Unknown
+7924,Latin America and Caribbean (WB),1985-01-01,20429118.0,,0.0,Unknown
+7925,Latin America and Caribbean (WB),1986-01-01,21467314.0,,0.0,Unknown
+7926,Latin America and Caribbean (WB),1987-01-01,22731308.0,,3917.0,Unknown
+7927,Latin America and Caribbean (WB),1988-01-01,24211786.0,,12000.0,Unknown
+7928,Latin America and Caribbean (WB),1989-01-01,25547740.0,,30971.0,Unknown
+7929,Latin America and Caribbean (WB),1990-01-01,27623988.0,,125486.0,Unknown
+7930,Latin America and Caribbean (WB),1991-01-01,29876740.0,,297650.0,Unknown
+7931,Latin America and Caribbean (WB),1992-01-01,32960032.0,,647522.0,Unknown
+7932,Latin America and Caribbean (WB),1993-01-01,35946076.0,,1135572.0,Unknown
+7933,Latin America and Caribbean (WB),1994-01-01,40058380.0,,2255194.0,Unknown
+7934,Latin America and Caribbean (WB),1995-01-01,43627656.0,,3928099.0,Unknown
+7935,Latin America and Caribbean (WB),1996-01-01,48338304.0,,6648040.0,Unknown
+7936,Latin America and Caribbean (WB),1997-01-01,53805224.0,,12754452.0,Unknown
+7937,Latin America and Caribbean (WB),1998-01-01,59446364.0,,21248432.0,Unknown
+7938,Latin America and Caribbean (WB),1999-01-01,66858480.0,,40120476.0,Unknown
+7939,Latin America and Caribbean (WB),2000-01-01,76266470.0,138033.0,63763644.0,Unknown
+7940,Latin America and Caribbean (WB),2001-01-01,85279016.0,615622.0,84724350.0,Unknown
+7941,Latin America and Caribbean (WB),2002-01-01,88420984.0,1527181.0,101590250.0,Unknown
+7942,Latin America and Caribbean (WB),2003-01-01,91757480.0,2475357.0,126313260.0,Unknown
+7943,Latin America and Caribbean (WB),2004-01-01,95295060.0,6154798.0,174822260.0,Unknown
+7944,Latin America and Caribbean (WB),2005-01-01,98845704.0,8388283.0,240755470.0,Unknown
+7945,Latin America and Caribbean (WB),2006-01-01,99621340.0,12978925.0,306543460.0,Unknown
+7946,Latin America and Caribbean (WB),2007-01-01,102281220.0,20011772.0,382525000.0,Unknown
+7947,Latin America and Caribbean (WB),2008-01-01,106627390.0,27808516.0,460658980.0,Unknown
+7948,Latin America and Caribbean (WB),2009-01-01,106535630.0,33700980.0,514300800.0,Unknown
+7949,Latin America and Caribbean (WB),2010-01-01,106763736.0,39176296.0,573298940.0,Unknown
+7950,Latin America and Caribbean (WB),2011-01-01,107942570.0,46277176.0,631242600.0,Unknown
+7951,Latin America and Caribbean (WB),2012-01-01,110152510.0,51787000.0,665970240.0,Unknown
+7952,Latin America and Caribbean (WB),2013-01-01,109410940.0,56674720.0,707502300.0,Unknown
+7953,Latin America and Caribbean (WB),2014-01-01,108529864.0,61640204.0,712256800.0,Unknown
+7954,Latin America and Caribbean (WB),2015-01-01,109860580.0,67115544.0,694215600.0,Unknown
+7955,Latin America and Caribbean (WB),2016-01-01,109517660.0,71531176.0,690844160.0,Unknown
+7956,Latin America and Caribbean (WB),2017-01-01,105252960.0,76734540.0,675948500.0,Unknown
+7957,Latin America and Caribbean (WB),2018-01-01,102939300.0,82015310.0,670708100.0,Unknown
+7958,Latin America and Caribbean (WB),2019-01-01,95926984.0,86850720.0,663105000.0,Unknown
+7959,Latin America and Caribbean (WB),2020-01-01,94313190.0,97099200.0,664134460.0,Unknown
+7960,Latin America and Caribbean (WB),2021-01-01,89395190.0,104413430.0,693093570.0,Unknown
+8080,Middle East and North Africa (WB),1960-01-01,578741.0,,0.0,Unknown
+8081,Middle East and North Africa (WB),1961-01-01,578741.0,,,Unknown
+8082,Middle East and North Africa (WB),1962-01-01,578741.0,,,Unknown
+8083,Middle East and North Africa (WB),1963-01-01,578741.0,,,Unknown
+8084,Middle East and North Africa (WB),1964-01-01,578741.0,,,Unknown
+8085,Middle East and North Africa (WB),1966-01-01,893035.0,,,Unknown
+8086,Middle East and North Africa (WB),1967-01-01,893035.0,,,Unknown
+8087,Middle East and North Africa (WB),1968-01-01,893035.0,,,Unknown
+8088,Middle East and North Africa (WB),1969-01-01,893035.0,,,Unknown
+8089,Middle East and North Africa (WB),1970-01-01,1537131.0,,0.0,Unknown
+8090,Middle East and North Africa (WB),1971-01-01,1545558.0,,,Unknown
+8091,Middle East and North Africa (WB),1972-01-01,1545558.0,,,Unknown
+8092,Middle East and North Africa (WB),1973-01-01,1545558.0,,,Unknown
+8093,Middle East and North Africa (WB),1974-01-01,1545558.0,,,Unknown
+8094,Middle East and North Africa (WB),1975-01-01,2371808.0,,0.0,Unknown
+8095,Middle East and North Africa (WB),1976-01-01,2632997.0,,0.0,Unknown
+8096,Middle East and North Africa (WB),1977-01-01,2860409.0,,0.0,Unknown
+8097,Middle East and North Africa (WB),1978-01-01,3103334.0,,0.0,Unknown
+8098,Middle East and North Africa (WB),1979-01-01,3417009.0,,0.0,Unknown
+8099,Middle East and North Africa (WB),1980-01-01,3672378.0,,0.0,Unknown
+8100,Middle East and North Africa (WB),1981-01-01,4794068.0,,0.0,Unknown
+8101,Middle East and North Africa (WB),1982-01-01,5667993.0,,2330.0,Unknown
+8102,Middle East and North Africa (WB),1983-01-01,6216598.0,,3564.0,Unknown
+8103,Middle East and North Africa (WB),1984-01-01,6742564.0,,4936.0,Unknown
+8104,Middle East and North Africa (WB),1985-01-01,7571919.0,,7976.0,Unknown
+8105,Middle East and North Africa (WB),1986-01-01,8354217.0,,20756.0,Unknown
+8106,Middle East and North Africa (WB),1987-01-01,9093632.0,,33793.0,Unknown
+8107,Middle East and North Africa (WB),1988-01-01,9840561.0,,39447.0,Unknown
+8108,Middle East and North Africa (WB),1989-01-01,10596983.0,,58750.0,Unknown
+8109,Middle East and North Africa (WB),1990-01-01,11525049.0,,103858.0,Unknown
+8110,Middle East and North Africa (WB),1991-01-01,12578810.0,,155184.0,Unknown
+8111,Middle East and North Africa (WB),1992-01-01,14104972.0,,191885.0,Unknown
+8112,Middle East and North Africa (WB),1993-01-01,15619862.0,,269134.0,Unknown
+8113,Middle East and North Africa (WB),1994-01-01,17365848.0,,413526.0,Unknown
+8114,Middle East and North Africa (WB),1995-01-01,19308560.0,,973700.0,Unknown
+8115,Middle East and North Africa (WB),1996-01-01,21362594.0,,2039078.0,Unknown
+8116,Middle East and North Africa (WB),1997-01-01,23460444.0,,3541826.0,Unknown
+8117,Middle East and North Africa (WB),1998-01-01,26113780.0,,5074447.0,Unknown
+8118,Middle East and North Africa (WB),1999-01-01,29209276.0,,7500527.0,Unknown
+8119,Middle East and North Africa (WB),2000-01-01,32074250.0,,14393980.0,Unknown
+8120,Middle East and North Africa (WB),2001-01-01,35415200.0,,24207676.0,Unknown
+8121,Middle East and North Africa (WB),2002-01-01,39784600.0,388878.0,33593656.0,Unknown
+8122,Middle East and North Africa (WB),2003-01-01,44006410.0,857526.0,44399316.0,Unknown
+8123,Middle East and North Africa (WB),2004-01-01,46752670.0,,62657236.0,Unknown
+8124,Middle East and North Africa (WB),2005-01-01,52676170.0,2141398.0,98356936.0,Unknown
+8125,Middle East and North Africa (WB),2006-01-01,56489924.0,3116409.0,143764620.0,Unknown
+8126,Middle East and North Africa (WB),2007-01-01,60186916.0,4577861.0,203234510.0,Unknown
+8127,Middle East and North Africa (WB),2008-01-01,62656108.0,6267066.0,251627980.0,Unknown
+8128,Middle East and North Africa (WB),2009-01-01,63427820.0,8075140.0,308984160.0,Unknown
+8129,Middle East and North Africa (WB),2010-01-01,63763790.0,9979597.0,354183400.0,Unknown
+8130,Middle East and North Africa (WB),2011-01-01,65782340.0,12674252.0,387335330.0,Unknown
+8131,Middle East and North Africa (WB),2012-01-01,66843010.0,16127317.0,415289060.0,Unknown
+8132,Middle East and North Africa (WB),2013-01-01,65741570.0,16092918.0,445830820.0,Unknown
+8133,Middle East and North Africa (WB),2014-01-01,58985880.0,19129368.0,456533860.0,Unknown
+8134,Middle East and North Africa (WB),2015-01-01,63943770.0,26904840.0,466483170.0,Unknown
+8135,Middle East and North Africa (WB),2016-01-01,65951892.0,29926552.0,470359070.0,Unknown
+8136,Middle East and North Africa (WB),2017-01-01,67701944.0,39198720.0,474369900.0,Unknown
+8137,Middle East and North Africa (WB),2018-01-01,66250316.0,42454690.0,468336860.0,Unknown
+8138,Middle East and North Africa (WB),2019-01-01,69166930.0,44283756.0,503693060.0,Unknown
+8139,Middle East and North Africa (WB),2020-01-01,71439500.0,51121570.0,513929250.0,Unknown
+8140,Middle East and North Africa (WB),2021-01-01,70260770.0,54621360.0,516125220.0,Unknown
+8141,Middle East and North Africa (WB),1965-01-01,,,0.0,Unknown
+10150,North America (WB),1960-01-01,54265800.0,,0.0,Unknown
+10151,North America (WB),1961-01-01,54265800.0,,,Unknown
+10152,North America (WB),1962-01-01,54265800.0,,,Unknown
+10153,North America (WB),1963-01-01,54265800.0,,,Unknown
+10154,North America (WB),1964-01-01,54265800.0,,,Unknown
+10155,North America (WB),1965-01-01,63570544.0,,0.0,Unknown
+10156,North America (WB),1966-01-01,63570544.0,,,Unknown
+10157,North America (WB),1967-01-01,63570544.0,,,Unknown
+10158,North America (WB),1968-01-01,63570544.0,,,Unknown
+10159,North America (WB),1969-01-01,63570544.0,,,Unknown
+10160,North America (WB),1970-01-01,75569030.0,,0.0,Unknown
+10161,North America (WB),1971-01-01,75569030.0,,,Unknown
+10162,North America (WB),1972-01-01,75569030.0,,,Unknown
+10163,North America (WB),1973-01-01,75569030.0,,,Unknown
+10164,North America (WB),1974-01-01,75569030.0,,,Unknown
+10165,North America (WB),1975-01-01,88810500.0,,0.0,Unknown
+10166,North America (WB),1976-01-01,91433900.0,,0.0,Unknown
+10167,North America (WB),1977-01-01,94365384.0,,0.0,Unknown
+10168,North America (WB),1978-01-01,97722500.0,,0.0,Unknown
+10169,North America (WB),1979-01-01,100881500.0,,0.0,Unknown
+10170,North America (WB),1980-01-01,104283370.0,,0.0,Unknown
+10171,North America (WB),1981-01-01,115877224.0,,,Unknown
+10172,North America (WB),1982-01-01,117881110.0,,,Unknown
+10173,North America (WB),1983-01-01,121108510.0,,,Unknown
+10174,North America (WB),1984-01-01,124406730.0,,91600.0,Unknown
+10175,North America (WB),1985-01-01,128496300.0,,352213.0,Unknown
+10176,North America (WB),1986-01-01,131268520.0,,741825.0,Unknown
+10177,North America (WB),1987-01-01,136266380.0,,1329219.0,Unknown
+10178,North America (WB),1988-01-01,141097180.0,,2272074.0,Unknown
+10179,North America (WB),1989-01-01,146188660.0,,3854867.0,Unknown
+10180,North America (WB),1990-01-01,151447340.0,,5867933.0,Unknown
+10181,North America (WB),1991-01-01,155266800.0,,8334419.0,Unknown
+10182,North America (WB),1992-01-01,159627950.0,,12061300.0,Unknown
+10183,North America (WB),1993-01-01,164865020.0,,17345844.0,Unknown
+10184,North America (WB),1994-01-01,170742560.0,,26005328.0,Unknown
+10185,North America (WB),1995-01-01,177272400.0,,36381764.0,Unknown
+10186,North America (WB),1996-01-01,184468530.0,,47548750.0,Unknown
+10187,North America (WB),1997-01-01,192578850.0,,59517570.0,Unknown
+10188,North America (WB),1998-01-01,199197730.0,845900.0,74567896.0,Unknown
+10189,North America (WB),1999-01-01,209936930.0,3336286.0,92970840.0,Unknown
+10190,North America (WB),2000-01-01,213409070.0,8480806.0,118218030.0,Unknown
+10191,North America (WB),2001-01-01,212752940.0,15628812.0,139162340.0,Unknown
+10192,North America (WB),2002-01-01,209928140.0,23396548.0,153702000.0,Unknown
+10193,North America (WB),2003-01-01,203599280.0,32257342.0,173968000.0,Unknown
+10194,North America (WB),2004-01-01,198307570.0,42768520.0,199888000.0,Unknown
+10195,North America (WB),2005-01-01,193361400.0,58178836.0,220769310.0,Unknown
+10196,North America (WB),2006-01-01,185753550.0,68305340.0,248409200.0,Unknown
+10197,North America (WB),2007-01-01,176757780.0,80808120.0,269646400.0,Unknown
+10198,North America (WB),2008-01-01,181070600.0,87006260.0,283471500.0,Unknown
+10199,North America (WB),2009-01-01,171638700.0,90322000.0,298179900.0,Unknown
+10200,North America (WB),2010-01-01,168103800.0,95379200.0,311031600.0,Unknown
+10201,North America (WB),2011-01-01,161593000.0,99599576.0,324244000.0,Unknown
+10202,North America (WB),2012-01-01,156390000.0,104203910.0,332649000.0,Unknown
+10203,North America (WB),2013-01-01,150226000.0,108166560.0,339152300.0,Unknown
+10204,North America (WB),2014-01-01,144927840.0,110412730.0,351445500.0,Unknown
+10205,North America (WB),2015-01-01,140472270.0,115357380.0,361904000.0,Unknown
+10206,North America (WB),2016-01-01,136518860.0,119123300.0,369053900.0,Unknown
+10207,North America (WB),2017-01-01,130787880.0,122146616.0,371871000.0,Unknown
+10208,North America (WB),2018-01-01,124175000.0,125201610.0,381453000.0,Unknown
+10209,North America (WB),2019-01-01,120052000.0,129457176.0,390196960.0,Unknown
+10210,North America (WB),2020-01-01,115164000.0,137080820.0,384950140.0,Unknown
+10211,North America (WB),2021-01-01,110041000.0,143484590.0,394340000.0,Unknown
+12164,South Asia (WB),1960-01-01,429647.0,,0.0,Unknown
+12165,South Asia (WB),1961-01-01,429647.0,,,Unknown
+12166,South Asia (WB),1962-01-01,429647.0,,,Unknown
+12167,South Asia (WB),1963-01-01,429647.0,,,Unknown
+12168,South Asia (WB),1964-01-01,429647.0,,,Unknown
+12169,South Asia (WB),1965-01-01,756644.0,,0.0,Unknown
+12170,South Asia (WB),1966-01-01,756644.0,,,Unknown
+12171,South Asia (WB),1967-01-01,756644.0,,,Unknown
+12172,South Asia (WB),1968-01-01,756644.0,,,Unknown
+12173,South Asia (WB),1969-01-01,756644.0,,,Unknown
+12174,South Asia (WB),1970-01-01,1220101.0,,0.0,Unknown
+12175,South Asia (WB),1971-01-01,1220101.0,,,Unknown
+12176,South Asia (WB),1972-01-01,1220101.0,,,Unknown
+12177,South Asia (WB),1973-01-01,1220101.0,,,Unknown
+12178,South Asia (WB),1974-01-01,1220101.0,,,Unknown
+12179,South Asia (WB),1975-01-01,1805085.0,,0.0,Unknown
+12180,South Asia (WB),1976-01-01,1983234.0,,0.0,Unknown
+12181,South Asia (WB),1977-01-01,2121381.0,,0.0,Unknown
+12182,South Asia (WB),1978-01-01,2295448.0,,0.0,Unknown
+12183,South Asia (WB),1979-01-01,2475866.0,,0.0,Unknown
+12184,South Asia (WB),1980-01-01,2640060.0,,0.0,Unknown
+12185,South Asia (WB),1981-01-01,2836713.0,,0.0,Unknown
+12186,South Asia (WB),1982-01-01,3027745.0,,0.0,Unknown
+12187,South Asia (WB),1983-01-01,3289546.0,,0.0,Unknown
+12188,South Asia (WB),1984-01-01,3592965.0,,0.0,Unknown
+12189,South Asia (WB),1985-01-01,3915438.0,,0.0,Unknown
+12190,South Asia (WB),1986-01-01,4325813.0,,0.0,Unknown
+12191,South Asia (WB),1987-01-01,4725103.0,,0.0,Unknown
+12192,South Asia (WB),1988-01-01,5179389.0,,0.0,Unknown
+12193,South Asia (WB),1989-01-01,5765921.0,,0.0,Unknown
+12194,South Asia (WB),1990-01-01,6359099.0,,3010.0,Unknown
+12195,South Asia (WB),1991-01-01,7385414.0,,10300.0,Unknown
+12196,South Asia (WB),1992-01-01,8517889.0,,16394.0,Unknown
+12197,South Asia (WB),1993-01-01,10073239.0,,31187.0,Unknown
+12198,South Asia (WB),1994-01-01,12189371.0,,54948.0,Unknown
+12199,South Asia (WB),1995-01-01,14728124.0,,171460.0,Unknown
+12200,South Asia (WB),1996-01-01,17653554.0,,471054.0,Unknown
+12201,South Asia (WB),1997-01-01,21262340.0,,1159044.0,Unknown
+12202,South Asia (WB),1998-01-01,25458632.0,,1642304.0,Unknown
+12203,South Asia (WB),1999-01-01,30803630.0,,2564006.0,Unknown
+12204,South Asia (WB),2000-01-01,37082776.0,,4610654.0,Unknown
+12205,South Asia (WB),2001-01-01,43552120.0,50327.0,8506448.0,Unknown
+12206,South Asia (WB),2002-01-01,46973504.0,83191.0,16793720.0,Unknown
+12207,South Asia (WB),2003-01-01,48190710.0,144282.0,39203390.0,Unknown
+12208,South Asia (WB),2004-01-01,53002176.0,256367.0,63084788.0,Unknown
+12209,South Asia (WB),2005-01-01,58268270.0,1387080.0,116939910.0,Unknown
+12210,South Asia (WB),2006-01-01,49703340.0,2357243.0,229130640.0,Unknown
+12211,South Asia (WB),2007-01-01,48749230.0,3303988.0,347230180.0,Unknown
+12212,South Asia (WB),2008-01-01,47987064.0,5629923.0,503420160.0,Unknown
+12213,South Asia (WB),2009-01-01,48749690.0,8660474.0,703991360.0,Unknown
+12214,South Asia (WB),2010-01-01,46941330.0,12508277.0,956959100.0,Unknown
+12215,South Asia (WB),2011-01-01,44053704.0,15470515.0,1133612200.0,Unknown
+12216,South Asia (WB),2012-01-01,42185376.0,17720392.0,1134455200.0,Unknown
+12217,South Asia (WB),2013-01-01,40166876.0,18859246.0,1190248700.0,Unknown
+12218,South Asia (WB),2014-01-01,36567516.0,21716380.0,1271478700.0,Unknown
+12219,South Asia (WB),2015-01-01,34210200.0,24615628.0,1330871700.0,Unknown
+12220,South Asia (WB),2016-01-01,31769048.0,28905008.0,1481310800.0,Unknown
+12221,South Asia (WB),2017-01-01,30507486.0,29260658.0,1554228900.0,Unknown
+12222,South Asia (WB),2018-01-01,29694380.0,30728788.0,1584779400.0,Unknown
+12223,South Asia (WB),2019-01-01,28458766.0,32060790.0,1573644200.0,Unknown
+12224,South Asia (WB),2020-01-01,27836154.0,38670820.0,1597698000.0,Unknown
+12225,South Asia (WB),2021-01-01,30253236.0,43256340.0,1556027400.0,Unknown
+12226,Sub-Saharan Africa (WB),1960-01-01,844742.0,,0.0,Unknown
+12227,Sub-Saharan Africa (WB),1961-01-01,844742.0,,,Unknown
+12228,Sub-Saharan Africa (WB),1962-01-01,844742.0,,,Unknown
+12229,Sub-Saharan Africa (WB),1963-01-01,844742.0,,,Unknown
+12230,Sub-Saharan Africa (WB),1964-01-01,844742.0,,,Unknown
+12231,Sub-Saharan Africa (WB),1966-01-01,1076977.0,,,Unknown
+12232,Sub-Saharan Africa (WB),1967-01-01,1076977.0,,,Unknown
+12233,Sub-Saharan Africa (WB),1968-01-01,1076977.0,,,Unknown
+12234,Sub-Saharan Africa (WB),1969-01-01,1076977.0,,,Unknown
+12235,Sub-Saharan Africa (WB),1970-01-01,1347135.0,,0.0,Unknown
+12236,Sub-Saharan Africa (WB),1971-01-01,1369468.0,,,Unknown
+12237,Sub-Saharan Africa (WB),1972-01-01,1369468.0,,,Unknown
+12238,Sub-Saharan Africa (WB),1973-01-01,1369468.0,,,Unknown
+12239,Sub-Saharan Africa (WB),1974-01-01,1369468.0,,,Unknown
+12240,Sub-Saharan Africa (WB),1975-01-01,1720513.0,,0.0,Unknown
+12241,Sub-Saharan Africa (WB),1976-01-01,1831701.0,,0.0,Unknown
+12242,Sub-Saharan Africa (WB),1977-01-01,1939208.0,,0.0,Unknown
+12243,Sub-Saharan Africa (WB),1978-01-01,2056243.0,,0.0,Unknown
+12244,Sub-Saharan Africa (WB),1979-01-01,2199539.0,,0.0,Unknown
+12245,Sub-Saharan Africa (WB),1980-01-01,2377186.0,,0.0,Unknown
+12246,Sub-Saharan Africa (WB),1981-01-01,2777344.0,,0.0,Unknown
+12247,Sub-Saharan Africa (WB),1982-01-01,2980835.0,,0.0,Unknown
+12248,Sub-Saharan Africa (WB),1983-01-01,3200500.0,,0.0,Unknown
+12249,Sub-Saharan Africa (WB),1984-01-01,3346914.0,,0.0,Unknown
+12250,Sub-Saharan Africa (WB),1985-01-01,3562207.0,,0.0,Unknown
+12251,Sub-Saharan Africa (WB),1986-01-01,3877260.0,,0.0,Unknown
+12252,Sub-Saharan Africa (WB),1987-01-01,4097388.0,,0.0,Unknown
+12253,Sub-Saharan Africa (WB),1988-01-01,4371860.0,,0.0,Unknown
+12254,Sub-Saharan Africa (WB),1989-01-01,4685890.5,,3980.0,Unknown
+12255,Sub-Saharan Africa (WB),1990-01-01,5044861.0,,7880.0,Unknown
+12256,Sub-Saharan Africa (WB),1991-01-01,5280405.0,,9600.0,Unknown
+12257,Sub-Saharan Africa (WB),1992-01-01,5416065.0,,17406.0,Unknown
+12258,Sub-Saharan Africa (WB),1993-01-01,5673482.0,,59142.0,Unknown
+12259,Sub-Saharan Africa (WB),1994-01-01,6010492.0,,372608.0,Unknown
+12260,Sub-Saharan Africa (WB),1995-01-01,6457821.0,,601706.0,Unknown
+12261,Sub-Saharan Africa (WB),1996-01-01,6946744.0,,1083260.0,Unknown
+12262,Sub-Saharan Africa (WB),1997-01-01,7581157.0,,2087517.0,Unknown
+12263,Sub-Saharan Africa (WB),1998-01-01,8369805.0,,3872303.0,Unknown
+12264,Sub-Saharan Africa (WB),1999-01-01,9185513.0,,6466858.0,Unknown
+12265,Sub-Saharan Africa (WB),2000-01-01,9200321.0,,11445272.0,Unknown
+12266,Sub-Saharan Africa (WB),2001-01-01,9592369.0,,17046728.0,Unknown
+12267,Sub-Saharan Africa (WB),2002-01-01,10157353.0,,25098100.0,Unknown
+12268,Sub-Saharan Africa (WB),2003-01-01,10724245.0,,35687624.0,Unknown
+12269,Sub-Saharan Africa (WB),2004-01-01,11163660.0,,54212996.0,Unknown
+12270,Sub-Saharan Africa (WB),2005-01-01,11163046.0,221153.0,90368340.0,Unknown
+12271,Sub-Saharan Africa (WB),2006-01-01,11879141.0,,135233900.0,Unknown
+12272,Sub-Saharan Africa (WB),2007-01-01,12207484.0,671709.0,184823780.0,Unknown
+12273,Sub-Saharan Africa (WB),2008-01-01,12216529.0,801225.0,261134050.0,Unknown
+12274,Sub-Saharan Africa (WB),2009-01-01,13190751.0,947491.0,316759700.0,Unknown
+12275,Sub-Saharan Africa (WB),2010-01-01,12823832.0,1345449.0,387953400.0,Unknown
+12276,Sub-Saharan Africa (WB),2011-01-01,12375399.0,1654192.0,471725440.0,Unknown
+12277,Sub-Saharan Africa (WB),2012-01-01,11886176.0,2095874.0,544447400.0,Unknown
+12278,Sub-Saharan Africa (WB),2013-01-01,10573273.0,2971686.0,618078200.0,Unknown
+12279,Sub-Saharan Africa (WB),2014-01-01,10641962.0,3613564.0,680980500.0,Unknown
+12280,Sub-Saharan Africa (WB),2015-01-01,10633453.0,3652800.0,751999700.0,Unknown
+12281,Sub-Saharan Africa (WB),2016-01-01,11191422.0,4100816.0,752397700.0,Unknown
+12282,Sub-Saharan Africa (WB),2017-01-01,10882514.0,4167791.0,765230800.0,Unknown
+12283,Sub-Saharan Africa (WB),2018-01-01,7849571.0,4370266.0,770394430.0,Unknown
+12284,Sub-Saharan Africa (WB),2019-01-01,7750315.0,5329152.0,881711550.0,Unknown
+12285,Sub-Saharan Africa (WB),2020-01-01,7942373.0,6694650.0,943916900.0,Unknown
+12286,Sub-Saharan Africa (WB),2021-01-01,5443625.0,6326061.0,805604030.0,Unknown
+12287,Sub-Saharan Africa (WB),1965-01-01,,,0.0,Unknown
+12906,West Bank and Gaza,1992-01-01,73000.0,,0.0,Unknown
+12907,West Bank and Gaza,1993-01-01,75000.0,,0.0,Unknown
+12908,West Bank and Gaza,1994-01-01,78400.0,,0.0,Unknown
+12909,West Bank and Gaza,1995-01-01,80000.0,,,Unknown
+12910,West Bank and Gaza,1996-01-01,83381.0,,,Unknown
+12911,West Bank and Gaza,1997-01-01,110893.0,,,Unknown
+12912,West Bank and Gaza,1998-01-01,167271.0,,,Unknown
+12913,West Bank and Gaza,1999-01-01,222198.0,,,Unknown
+12914,West Bank and Gaza,2000-01-01,272211.0,,7076.0,Unknown
+12915,West Bank and Gaza,2001-01-01,255218.0,,175941.0,Unknown
+12916,West Bank and Gaza,2002-01-01,241894.0,,251602.0,Unknown
+12917,West Bank and Gaza,2003-01-01,243494.0,,264091.0,Unknown
+12918,West Bank and Gaza,2004-01-01,271458.0,18.0,436628.0,Unknown
+12919,West Bank and Gaza,2005-01-01,337025.0,7463.0,567584.0,Unknown
+12920,West Bank and Gaza,2006-01-01,321999.0,27172.0,821800.0,Unknown
+12921,West Bank and Gaza,2007-01-01,348788.0,55648.0,1021481.0,Unknown
+12922,West Bank and Gaza,2008-01-01,354804.0,,1314406.0,Unknown
+12923,West Bank and Gaza,2009-01-01,368216.0,,1800000.0,Unknown
+12924,West Bank and Gaza,2010-01-01,360402.0,,2603582.0,Unknown
+12925,West Bank and Gaza,2011-01-01,382700.0,155964.0,2884964.0,Unknown
+12926,West Bank and Gaza,2012-01-01,393880.0,186380.0,3134700.0,Unknown
+12927,West Bank and Gaza,2013-01-01,403025.0,213065.0,3190233.0,Unknown
+12928,West Bank and Gaza,2014-01-01,403118.0,235142.0,3197550.0,Unknown
+12929,West Bank and Gaza,2015-01-01,406500.0,274500.0,3531000.0,Unknown
+12930,West Bank and Gaza,2016-01-01,432000.0,320684.0,3713190.0,Unknown
+12931,West Bank and Gaza,2017-01-01,476239.0,359872.0,3996206.0,Unknown
+12932,West Bank and Gaza,2018-01-01,469741.0,364086.0,4375502.0,Unknown
+12933,West Bank and Gaza,2019-01-01,467189.0,364881.0,4300230.0,Unknown
+12934,West Bank and Gaza,2020-01-01,466283.0,376911.0,4062334.0,Unknown
+12935,West Bank and Gaza,2021-01-01,485829.0,405014.0,4052966.0,Unknown
+12936,West Bank and Gaza,1990-01-01,,,0.0,Unknown
+12937,West Bank and Gaza,1991-01-01,,,0.0,Unknown
